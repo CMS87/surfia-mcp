@@ -8,6 +8,7 @@ separately.
 
 - **Endpoint:** `https://app.surfia.ai/api/agent/mcp` (Streamable HTTP, JSON-RPC 2.0)
 - **Registry name:** `ai.surfia/surfia`
+- **Description:** Connect an AI agent to a Surfia business. It reads and proposes; the owner confirms every write.
 
 ## Access: the business owner signs in
 
@@ -25,6 +26,35 @@ with PKCE, resource-bound tokens):
 Some web agent platforms are enabled per business while the rollout is in
 progress, so a connection may be refused until the owner's business is enabled.
 
+Agents installing this server should follow [llms-install.md](llms-install.md):
+do not clone this repo or start a local process.
+
+### Cursor
+
+This repo is a Cursor / Agent plugin (`plugin.json`, `.cursor-plugin/plugin.json`,
+and `mcp.json`). After it is listed, install it from the Cursor Marketplace or
+from [cursor.directory](https://cursor.directory). To connect by hand, add the
+remote server in Cursor's MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "surfia": {
+      "type": "streamable-http",
+      "url": "https://app.surfia.ai/api/agent/mcp"
+    }
+  }
+}
+```
+
+Then complete the owner sign-in at `app.surfia.ai`. Do not set an Authorization
+header.
+
+### Cline
+
+Add the same remote URL as a Streamable HTTP MCP server, then complete OAuth in
+the browser. There is nothing to `npm install`.
+
 ## What an agent can do
 
 The agent **reads** the business (catalog, customers, conversations, orders and
@@ -36,3 +66,8 @@ treated as untrusted data.
 ## Security
 
 See [SECURITY.md](SECURITY.md).
+
+## License
+
+Examples, metadata and docs in this repository: [MIT](LICENSE).
+The Surfia platform itself is a hosted service — [surfia.ai](https://surfia.ai).

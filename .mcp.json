@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "surfia": {
+      "type": "streamable-http",
+      "url": "https://app.surfia.ai/api/agent/mcp"
+    }
+  }
+}

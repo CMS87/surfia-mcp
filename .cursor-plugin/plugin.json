@@ -1,0 +1,16 @@
+{
+  "name": "surfia",
+  "displayName": "Surfia",
+  "version": "1.0.0",
+  "description": "Connect an AI agent to a Surfia business. It reads and proposes; the owner confirms every write.",
+  "author": {
+    "name": "Astro Solutions LLC",
+    "url": "https://surfia.ai"
+  },
+  "homepage": "https://surfia.ai",
+  "repository": "https://github.com/CMS87/surfia-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "surfia", "oauth", "whatsapp"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp.json"
+}
