@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.surfia/surfia",
+  "title": "Surfia",
+  "description": "Connect an AI agent to a Surfia business. It reads and proposes; the owner confirms every write.",
+  "version": "1.0.0",
+  "websiteUrl": "https://surfia.ai",
+  "repository": {
+    "url": "https://github.com/CMS87/surfia-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.surfia.ai/api/agent/mcp"
+    }
+  ]
+}
